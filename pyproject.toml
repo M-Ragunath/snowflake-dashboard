@@ -1,0 +1,14 @@
+[project]
+name = "snowflake-dashboard"
+requires-python = ">= 3.11"
+version = "0.0.1"
+description = ""
+dependencies = [
+    "pandas>=2.2.0",
+    "pillow>=10.4.0",
+    "streamlit[snowflake]>=1.54.0",
+]
+
+[tool.uv]
+constraint-dependencies = ["numba>=0.56.0"]
+package = false

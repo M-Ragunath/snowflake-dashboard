@@ -1,0 +1,60 @@
+definition_version: 1
+entities:
+  streamlit_app:
+    type: streamlit
+    identifier:
+      database: GOVERNANCE
+      schema: PUBLIC
+      name: AUTO_CLASSIFICATION_DASHBOARD
+    title: auto-classification-dashboard
+    query_warehouse: COMPUTE_WH
+    compute_pool: SYSTEM_COMPUTE_POOL_CPU
+    run_mode: SpcsOnly
+    execute_as: OWNER
+    main_file: app.py
+    artifacts:
+      - pyproject.toml
+      - app.py
+      - queries.py
+      - .streamlit/config.toml
+      - classification/home.py
+      - classification/overview.py
+      - classification/coverage.py
+      - classification/unclassified.py
+      - classification/freshness.py
+      - classification/gaps.py
+      - classification/alerts.py
+      - classification/masking.py
+      - classification/costs.py
+      - governance/access_audit.py
+      - governance/access_log.py
+      - governance/privileged_access.py
+      - governance/login_monitor.py
+      - governance/network_security.py
+      - governance/data_sharing.py
+      - governance/role_hierarchy.py
+      - governance/lineage.py
+      - governance/tag_drift.py
+      - governance/time_travel.py
+      - governance/retention_inheritance.py
+      - governance/transient_audit.py
+      - governance/dropped_storage.py
+      - governance/clone_storage.py
+      - governance/change_tracking.py
+      - governance/dynamic_tables.py
+      - governance/recommendations.py
+      - governance/compliance.py
+      - finops/credit_overview.py
+      - finops/warehouse_usage.py
+      - finops/idle_warehouses.py
+      - finops/storage_costs.py
+      - finops/query_costs.py
+      - finops/top_spenders.py
+      - finops/chargeback.py
+      - finops/serverless_costs.py
+      - finops/budget_alerts.py
+      - finops/anomalies.py
+      - finops/query_errors.py
+      - finops/task_health.py
+      - finops/replication_health.py
+      - assets/APT.png
